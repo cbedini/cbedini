@@ -9,7 +9,7 @@
 - 🔭 I’m currently exploring **Data Science** and building interactive **Web Projects** with the help of Artificial Intelligence.
 - 📊 Check out my **7 Data Science repositories** featuring data analysis, machine learning, and **Jupyter Notebooks**.
 - 🌐 I design and deploy clean, functional websites for authors, artists, and vacation rentals.
-- 📫 How to reach me: *[Inserisci qui la tua email o il link a LinkedIn]*
+- 📫 How to reach me: *boh*
 
 ---
 
