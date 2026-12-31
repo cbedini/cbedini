@@ -19,7 +19,7 @@ Here is a collection of websites I created and deployed:
 | Project | Description | Live Site |
 | :--- | :--- | :--- |
 | **Valentina Supino** | Official website for writer and psychiatrist Valentina Supino (books, articles, biography). | [Visit Website](https://valentinasupino.github.io/) |
-| **Art in Paris** | is an interactive cultural discovery tool that helps users find museums, galleries, exhibitions and auction-house previews in Paris based on their location, available time, interests, opening hours and admission conditions, including free and reduced admission for jobseekers. | *Coming soon* |
+| **Art in Paris** | is an interactive cultural discovery tool that helps users find museums, galleries, exhibitions and auction-house previews in Paris based on their location, available time, interests, opening hours and admission conditions, including free and reduced admission for jobseekers. | [Visit App](https://cbedini.github.io/paris-culture-map/) |
 | **Medieval House** | Booking and presentation site for a medieval vacation rental. | *Coming soon* |
 | **Seaside House** | Showcase and rental information for a beach house. | *Coming soon* |
 
